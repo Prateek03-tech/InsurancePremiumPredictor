@@ -1,0 +1,1 @@
+Create Patient management system , showing endpoints of API's using FastApi.
